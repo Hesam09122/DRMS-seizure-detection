@@ -1,0 +1,221 @@
+feature,coef
+MOP delta PE [mean],0.20938922
+MOP delta mono [mean],-0.48433125
+MOP theta PE [mean],0.44998935
+MOP theta mono [mean],0.03176146
+MOP alpha PE [mean],-0.20009114
+MOP alpha mono [mean],-0.36356208
+MOP beta PE [mean],0.3546859
+MOP beta mono [mean],-0.26275277
+MOP gamma PE [mean],-0.30433142
+MOP gamma mono [mean],0.089089476
+MOP delta PE [sd],-0.05030329
+MOP delta mono [sd],-0.111173615
+MOP theta PE [sd],-0.0495048
+MOP theta mono [sd],0.15678829
+MOP alpha PE [sd],-0.25411183
+MOP alpha mono [sd],-0.13087177
+MOP beta PE [sd],-0.040712953
+MOP beta mono [sd],-0.0773886
+MOP gamma PE [sd],-0.015967239
+MOP gamma mono [sd],-0.3196393
+MOP delta PE [max],-0.21303508
+MOP delta mono [max],-0.44538012
+MOP theta PE [max],0.34187692
+MOP theta mono [max],0.18363306
+MOP alpha PE [max],-0.37282175
+MOP alpha mono [max],-0.23400757
+MOP beta PE [max],0.45053715
+MOP beta mono [max],0.2602411
+MOP gamma PE [max],-0.210021
+MOP gamma mono [max],-0.16313851
+MOP delta PE [min],-0.028859021
+MOP delta mono [min],-0.4675493
+MOP theta PE [min],0.02435418
+MOP theta mono [min],0.39778244
+MOP alpha PE [min],0.13685822
+MOP alpha mono [min],-0.09717738
+MOP beta PE [min],0.22729306
+MOP beta mono [min],0.13762252
+MOP gamma PE [min],0.2146346
+MOP gamma mono [min],-0.0036930586
+BP delta logabs [mean],0.12352206
+BP theta logabs [mean],0.055963285
+BP alpha logabs [mean],-0.06690818
+BP beta logabs [mean],0.50239354
+BP gamma logabs [mean],-0.13849749
+BP delta rel [mean],0.37134278
+BP theta rel [mean],0.27264732
+BP alpha rel [mean],0.2765716
+BP beta rel [mean],0.5284285
+BP gamma rel [mean],-0.415416
+BP delta logabs [sd],0.058565434
+BP theta logabs [sd],0.6474917
+BP alpha logabs [sd],-0.45730618
+BP beta logabs [sd],-0.33125192
+BP gamma logabs [sd],0.50273263
+BP delta rel [sd],-0.31139725
+BP theta rel [sd],0.35453516
+BP alpha rel [sd],-0.41786554
+BP beta rel [sd],-0.51707065
+BP gamma rel [sd],-0.6295994
+BP delta logabs [max],-0.4049248
+BP theta logabs [max],0.1576452
+BP alpha logabs [max],-0.19490863
+BP beta logabs [max],-0.05949126
+BP gamma logabs [max],0.0813536
+BP delta rel [max],0.29964828
+BP theta rel [max],-0.18690704
+BP alpha rel [max],0.070043534
+BP beta rel [max],0.3083313
+BP gamma rel [max],-0.30067247
+BP delta logabs [min],0.46493223
+BP theta logabs [min],0.50294036
+BP alpha logabs [min],-0.04235258
+BP beta logabs [min],-0.09437018
+BP gamma logabs [min],0.29101232
+BP delta rel [min],-0.18682915
+BP theta rel [min],-0.09719853
+BP alpha rel [min],-0.0014642188
+BP beta rel [min],0.113480255
+BP gamma rel [min],-0.52683467
+MTS delta H,-0.017227052
+MTS delta stay,0.2709619
+MTS delta occmax,0.042349353
+MTS delta occH,-0.42404857
+MTS delta surge,0.8676913
+MTS delta surgemax,0.06554042
+MTS theta H,0.08724398
+MTS theta stay,-0.16324216
+MTS theta occmax,-0.12896563
+MTS theta occH,-0.24356319
+MTS theta surge,0.09692518
+MTS theta surgemax,-0.2996255
+MTS alpha H,-0.12460874
+MTS alpha stay,-0.22129637
+MTS alpha occmax,0.17857568
+MTS alpha occH,-0.232048
+MTS alpha surge,0.14107159
+MTS alpha surgemax,-0.12678738
+MTS beta H,-0.01908349
+MTS beta stay,0.026025793
+MTS beta occmax,0.42811364
+MTS beta occH,-0.6058802
+MTS beta surge,0.5042081
+MTS beta surgemax,-0.27916864
+MTS gamma H,0.038294945
+MTS gamma stay,0.010656836
+MTS gamma occmax,-0.022781625
+MTS gamma occH,0.036105238
+MTS gamma surge,0.3038448
+MTS gamma surgemax,-0.13012719
+ctx:MOP delta PE [mean],-0.30922875
+ctx:MOP delta mono [mean],0.022649901
+ctx:MOP theta PE [mean],-0.44834316
+ctx:MOP theta mono [mean],0.103414804
+ctx:MOP alpha PE [mean],0.09423123
+ctx:MOP alpha mono [mean],0.27530938
+ctx:MOP beta PE [mean],-0.068367004
+ctx:MOP beta mono [mean],0.15015516
+ctx:MOP gamma PE [mean],-0.17131335
+ctx:MOP gamma mono [mean],-0.06637085
+ctx:MOP delta PE [sd],0.22023267
+ctx:MOP delta mono [sd],0.08972925
+ctx:MOP theta PE [sd],0.09176678
+ctx:MOP theta mono [sd],-0.0147304395
+ctx:MOP alpha PE [sd],0.25013086
+ctx:MOP alpha mono [sd],0.08360905
+ctx:MOP beta PE [sd],0.031724744
+ctx:MOP beta mono [sd],0.15833811
+ctx:MOP gamma PE [sd],-0.058182266
+ctx:MOP gamma mono [sd],0.110710144
+ctx:MOP delta PE [max],0.09576081
+ctx:MOP delta mono [max],0.21644174
+ctx:MOP theta PE [max],-0.2685337
+ctx:MOP theta mono [max],-0.2344045
+ctx:MOP alpha PE [max],0.2689722
+ctx:MOP alpha mono [max],0.27201623
+ctx:MOP beta PE [max],-0.42932835
+ctx:MOP beta mono [max],0.0721279
+ctx:MOP gamma PE [max],0.19624943
+ctx:MOP gamma mono [max],0.16929352
+ctx:MOP delta PE [min],-0.0069517684
+ctx:MOP delta mono [min],0.35009158
+ctx:MOP theta PE [min],-0.0050887233
+ctx:MOP theta mono [min],-0.28515974
+ctx:MOP alpha PE [min],-0.0063154874
+ctx:MOP alpha mono [min],0.07271003
+ctx:MOP beta PE [min],-0.15898299
+ctx:MOP beta mono [min],-0.038585447
+ctx:MOP gamma PE [min],-0.06006746
+ctx:MOP gamma mono [min],0.01847752
+ctx:BP delta logabs [mean],0.18274911
+ctx:BP theta logabs [mean],-0.039089125
+ctx:BP alpha logabs [mean],0.31105193
+ctx:BP beta logabs [mean],0.5436877
+ctx:BP gamma logabs [mean],-0.03330855
+ctx:BP delta rel [mean],0.8243972
+ctx:BP theta rel [mean],0.5418687
+ctx:BP alpha rel [mean],0.15037915
+ctx:BP beta rel [mean],0.7976288
+ctx:BP gamma rel [mean],0.31850302
+ctx:BP delta logabs [sd],0.21766576
+ctx:BP theta logabs [sd],-0.18132393
+ctx:BP alpha logabs [sd],0.37553254
+ctx:BP beta logabs [sd],-0.16932568
+ctx:BP gamma logabs [sd],-0.17243259
+ctx:BP delta rel [sd],-0.020354325
+ctx:BP theta rel [sd],-0.019074915
+ctx:BP alpha rel [sd],0.36890382
+ctx:BP beta rel [sd],0.09105428
+ctx:BP gamma rel [sd],0.039964695
+ctx:BP delta logabs [max],-0.1076926
+ctx:BP theta logabs [max],-0.4303863
+ctx:BP alpha logabs [max],0.10829497
+ctx:BP beta logabs [max],-0.3676837
+ctx:BP gamma logabs [max],0.34926695
+ctx:BP delta rel [max],0.26474294
+ctx:BP theta rel [max],0.10231487
+ctx:BP alpha rel [max],0.23718663
+ctx:BP beta rel [max],0.06964388
+ctx:BP gamma rel [max],0.18793555
+ctx:BP delta logabs [min],0.49534428
+ctx:BP theta logabs [min],0.14319594
+ctx:BP alpha logabs [min],0.10219884
+ctx:BP beta logabs [min],-0.1788793
+ctx:BP gamma logabs [min],0.016598208
+ctx:BP delta rel [min],-0.12476529
+ctx:BP theta rel [min],0.2106534
+ctx:BP alpha rel [min],0.087565705
+ctx:BP beta rel [min],0.16305158
+ctx:BP gamma rel [min],0.018273614
+ctx:MTS delta H,0.06748714
+ctx:MTS delta stay,-0.14947951
+ctx:MTS delta occmax,-0.20790604
+ctx:MTS delta occH,0.09462326
+ctx:MTS delta surge,-0.3414426
+ctx:MTS delta surgemax,-0.011193652
+ctx:MTS theta H,-0.011591682
+ctx:MTS theta stay,0.16988462
+ctx:MTS theta occmax,0.058190063
+ctx:MTS theta occH,-0.1526673
+ctx:MTS theta surge,-0.0008501893
+ctx:MTS theta surgemax,-0.1657631
+ctx:MTS alpha H,-0.079110846
+ctx:MTS alpha stay,0.20181009
+ctx:MTS alpha occmax,-0.11566483
+ctx:MTS alpha occH,0.02409696
+ctx:MTS alpha surge,-0.5340141
+ctx:MTS alpha surgemax,-0.10729759
+ctx:MTS beta H,0.2617091
+ctx:MTS beta stay,-0.053905632
+ctx:MTS beta occmax,-0.5052537
+ctx:MTS beta occH,-0.17592283
+ctx:MTS beta surge,0.13275234
+ctx:MTS beta surgemax,0.0025387343
+ctx:MTS gamma H,-0.20481667
+ctx:MTS gamma stay,-0.06425748
+ctx:MTS gamma occmax,-0.3166746
+ctx:MTS gamma occH,-0.27323937
+ctx:MTS gamma surge,-0.20448841
+ctx:MTS gamma surgemax,0.009330231
