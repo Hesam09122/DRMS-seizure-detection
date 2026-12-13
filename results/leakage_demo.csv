@@ -1,0 +1,16 @@
+features,classifier,protocol,bacc,chance
+SP,1-NN,10-fold (segments),0.8511371467953135,
+SP,1-NN,LOSO (subjects),0.585802894555479,
+SP,LR,10-fold (segments),0.7396623018607857,
+SP,LR,LOSO (subjects),0.589421088904204,
+BP,1-NN,10-fold (segments),0.9440041350792556,
+BP,1-NN,LOSO (subjects),0.6542039972432805,
+BP,LR,10-fold (segments),0.8719848380427291,
+BP,LR,LOSO (subjects),0.7196760854583046,
+MORSE features,1-NN,10-fold (segments),0.9334941419710544,
+MORSE features,1-NN,LOSO (subjects),0.7479324603721571,
+MORSE features,LR,10-fold (segments),0.8878359751895244,
+MORSE features,LR,LOSO (subjects),0.7643004824259132,
+SP,1-NN,subject ID (5-fold),0.674,0.043478260869565216
+BP,1-NN,subject ID (5-fold),0.87095,0.043478260869565216
+MORSE features,1-NN,subject ID (5-fold),0.7092,0.043478260869565216
